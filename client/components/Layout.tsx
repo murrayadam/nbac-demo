@@ -36,10 +36,10 @@ function Header() {
               Programs
             </Link>
             <Link
-              to="/community"
+              to="/community-partners"
               className="text-gray-700 hover:text-primary font-medium text-sm"
             >
-              Community
+              Community Partners
             </Link>
             <Link
               to="/news"

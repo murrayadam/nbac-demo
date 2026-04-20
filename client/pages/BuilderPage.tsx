@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { Content, fetchOneEntry, isPreviewing } from "@builder.io/sdk-react";
-import { customComponents } from "../../builder-registry";
+import { customComponents } from "@/builder-registry";
 
 const BUILDER_API_KEY = import.meta.env.VITE_BUILDER_API_KEY as string;
 

@@ -74,7 +74,7 @@ export default function Index() {
               <div className="inline-block bg-primary text-white px-4 py-1 rounded-full text-sm font-semibold mb-4">
                 State Farm Assist Tracker
               </div>
-              <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+              <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6">
                 Helping Our Community
               </h1>
               <p className="text-lg text-gray-700 mb-6">
@@ -100,7 +100,7 @@ export default function Index() {
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-12">
-            <h2 className="text-4xl font-bold text-center mb-4">
+            <h2 className="text-5xl md:text-6xl font-bold text-center mb-6">
               Community News
             </h2>
             <p className="text-center text-gray-600 max-w-2xl mx-auto">
@@ -140,12 +140,12 @@ export default function Index() {
       {/* NBA All Star Section */}
       <section className="bg-gray-50 py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-4xl font-bold text-center mb-12">
+          <h2 className="text-5xl md:text-6xl font-bold text-center mb-12">
             NBA All-Star 2025
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="bg-white rounded-lg p-8 shadow-sm">
-              <h3 className="text-2xl font-bold text-primary mb-4">
+              <h3 className="text-3xl font-bold text-primary mb-4">
                 All-Star Weekend
               </h3>
               <p className="text-gray-700 mb-4">
@@ -171,7 +171,7 @@ export default function Index() {
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-12">
-            <h2 className="text-4xl font-bold text-center mb-4">
+            <h2 className="text-5xl md:text-6xl font-bold text-center mb-6">
               Our Programs
             </h2>
             <p className="text-center text-gray-600 max-w-2xl mx-auto">
@@ -182,7 +182,7 @@ export default function Index() {
 
           {/* Key Initiatives */}
           <div className="mb-16">
-            <h3 className="text-2xl font-bold mb-8 text-center">Key Initiatives</h3>
+            <h3 className="text-3xl font-bold mb-8 text-center">Key Initiatives</h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {[
                 {
@@ -223,7 +223,7 @@ export default function Index() {
 
           {/* Key Programs */}
           <div>
-            <h3 className="text-2xl font-bold mb-8 text-center">Key Programs</h3>
+            <h3 className="text-3xl font-bold mb-8 text-center">Key Programs</h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {[
                 {
@@ -292,7 +292,7 @@ export default function Index() {
       <section className="bg-secondary text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-12">
-            <h2 className="text-4xl font-bold mb-4">
+            <h2 className="text-5xl md:text-7xl font-bold mb-6">
               Pushing Forward On All Fronts
             </h2>
             <p className="text-lg text-blue-100 max-w-2xl">
@@ -327,7 +327,7 @@ export default function Index() {
       {/* CTA Section */}
       <section className="bg-gray-900 text-white py-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-bold mb-4">Get Involved</h2>
+          <h2 className="text-5xl md:text-6xl font-bold mb-6">Get Involved</h2>
           <p className="text-lg text-gray-300 mb-8">
             There are many ways to support NBA Cares and make a difference in your
             community. Whether you're a player, team, or fan, we welcome your

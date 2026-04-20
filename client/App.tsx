@@ -13,7 +13,6 @@ import CommunityPartners from "./pages/CommunityPartners";
 import News from "./pages/News";
 import Impact from "./pages/Impact";
 import About from "./pages/About";
-import NotFound from "./pages/NotFound";
 import BuilderPage from "./pages/BuilderPage";
 
 const queryClient = new QueryClient();
@@ -33,9 +32,8 @@ const App = () => (
           <Route path="/impact" element={<Impact />} />
           <Route path="/about" element={<About />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-          {/* Builder.io Publish — renders any page created in the visual editor */}
-          <Route path="/builder/*" element={<BuilderPage />} />
-          <Route path="*" element={<NotFound />} />
+          {/* Builder.io Publish — catch-all: any page created in the CMS renders at its exact URL */}
+          <Route path="*" element={<BuilderPage />} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>

@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { Content, fetchOneEntry, isPreviewing } from "@builder.io/sdk-react";
 import { customComponents } from "@/builder-registry";
+import NotFound from "@/pages/NotFound";
 
 const BUILDER_API_KEY = import.meta.env.VITE_BUILDER_API_KEY as string;
 
@@ -26,12 +27,7 @@ export default function BuilderPage() {
   }, [location.pathname]);
 
   if (notFound && !isPreviewing()) {
-    return (
-      <div className="flex flex-col items-center justify-center min-h-screen gap-4">
-        <h1 className="text-4xl font-bold">404</h1>
-        <p className="text-muted-foreground">Page not found.</p>
-      </div>
-    );
+    return <NotFound />;
   }
 
   return (

@@ -9,6 +9,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import Programs from "./pages/Programs";
 import Community from "./pages/Community";
+import CommunityPartners from "./pages/CommunityPartners";
 import News from "./pages/News";
 import Impact from "./pages/Impact";
 import About from "./pages/About";
@@ -26,6 +27,7 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/programs" element={<Programs />} />
           <Route path="/community" element={<Community />} />
+          <Route path="/community-partners" element={<CommunityPartners />} />
           <Route path="/news" element={<News />} />
           <Route path="/impact" element={<Impact />} />
           <Route path="/about" element={<About />} />

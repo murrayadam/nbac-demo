@@ -1,0 +1,51 @@
+# Builder.io rules — NBAC project
+
+## Framework
+Plain React 18 + Vite (Gen 2 SDK: `@builder.io/sdk-react`).
+Package manager: pnpm.
+
+## Component conventions
+- Components live in `client/components/ui/` (Radix UI + Tailwind/CVA primitives).
+- All components use the `cn()` helper from `@/lib/utils` for conditional classes.
+- Prefer composing existing components over writing raw HTML.
+- Register new components in `builder-registry.ts` → `customComponents` array.
+
+## Design tokens (from client/global.css)
+All tokens are CSS custom properties consumed as `hsl(var(--TOKEN))` in Tailwind.
+
+### Colors
+| Token              | Light value              | Usage              |
+|--------------------|--------------------------|---------------------|
+| --primary          | hsl(0, 100%, 47%)        | Red — CTAs, rings   |
+| --secondary        | hsl(207, 45%, 35%)       | Navy blue           |
+| --background       | hsl(0, 0%, 100%)         | Page background     |
+| --foreground       | hsl(0, 0%, 0%)           | Body text           |
+| --muted            | hsl(210, 40%, 96.1%)     | Subtle fills        |
+| --muted-foreground | hsl(215.4, 16.3%, 46.9%) | Secondary text      |
+| --accent           | hsl(0, 100%, 47%)        | Same as primary     |
+| --destructive      | hsl(0, 84.2%, 60.2%)     | Errors / warnings   |
+| --border           | hsl(214.3, 31.8%, 91.4%) | Borders / dividers  |
+| --ring             | hsl(0, 100%, 47%)        | Focus rings         |
+
+### Typography
+| Element        | Font family              |
+|----------------|--------------------------|
+| h1, h2, h3     | "Knockout" (opentype)    |
+| h4, h5, h6     | "Roboto"                 |
+| body / default | "Roboto"                 |
+| utility / alt  | "Inter"                  |
+
+### Border radius
+| Token | Value      | Tailwind class |
+|-------|------------|----------------|
+| lg    | 0.5rem     | rounded-lg     |
+| md    | 0.375rem   | rounded-md     |
+| sm    | 0.25rem    | rounded-sm     |
+
+## Builder.io Publish integration
+- API key env var: `VITE_BUILDER_API_KEY`
+- Content model: `page`
+- Builder pages render at `/builder/*` via `client/pages/BuilderPage.tsx`
+- Registry: `builder-registry.ts` → `customComponents` exported array
+- Do NOT use `type: "enum"` — use `type: "text"` with an `enum` array instead.
+- Always add `defaultValue: []` on list inputs and `defaultValue: {}` on object inputs.

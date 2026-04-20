@@ -1,0 +1,55 @@
+---
+description: Design token reference for NBAC — colors, typography, and spacing. Apply when generating or editing any UI that should match the site's visual identity.
+globs: client/**/*.{tsx,ts,css}
+---
+
+# Design Tokens
+
+All tokens are defined in `client/global.css` as CSS custom properties and consumed via Tailwind classes.
+
+## Color Tokens (Light Mode)
+
+| Tailwind class          | CSS variable           | Resolved value           | Usage                     |
+|-------------------------|------------------------|--------------------------|---------------------------|
+| `bg-primary`            | `--primary`            | hsl(0, 100%, 47%)        | Red — buttons, CTAs       |
+| `text-primary-foreground` | `--primary-foreground` | hsl(0, 0%, 100%)       | Text on primary           |
+| `bg-secondary`          | `--secondary`          | hsl(207, 45%, 35%)       | Navy blue — accents       |
+| `text-secondary-foreground` | `--secondary-foreground` | hsl(0, 0%, 100%)   | Text on secondary         |
+| `bg-background`         | `--background`         | hsl(0, 0%, 100%)         | Page background           |
+| `text-foreground`       | `--foreground`         | hsl(0, 0%, 0%)           | Body / heading text       |
+| `bg-muted`              | `--muted`              | hsl(210, 40%, 96.1%)     | Subtle fills / chips      |
+| `text-muted-foreground` | `--muted-foreground`   | hsl(215.4, 16.3%, 46.9%) | Secondary / caption text  |
+| `bg-accent`             | `--accent`             | hsl(0, 100%, 47%)        | Same as primary           |
+| `bg-destructive`        | `--destructive`        | hsl(0, 84.2%, 60.2%)     | Errors / warnings         |
+| `border-border`         | `--border`             | hsl(214.3, 31.8%, 91.4%) | UI borders                |
+| `ring-ring`             | `--ring`               | hsl(0, 100%, 47%)        | Focus ring                |
+
+## Typography
+
+Fonts are loaded in `client/global.css` via Google Fonts and a local `@font-face` rule.
+
+| Selector       | Font family           | Weights available       |
+|----------------|-----------------------|-------------------------|
+| `h1, h2, h3`   | **Knockout** (custom) | 400 (regular)           |
+| `h4, h5, h6`   | Roboto                | 300, 400, 500, 700      |
+| `body`         | Roboto                | 300, 400, 500, 700      |
+| utility        | Inter                 | 400, 500, 600, 700–900  |
+
+Tailwind font-family classes to use:
+- `font-["Knockout",sans-serif]` for display headings (h1–h3)
+- `font-["Roboto",sans-serif]` for body / h4–h6
+
+## Border Radius
+
+| Tailwind class  | Value                        |
+|-----------------|------------------------------|
+| `rounded-lg`    | `var(--radius)` = 0.5rem     |
+| `rounded-md`    | `calc(var(--radius) - 2px)`  |
+| `rounded-sm`    | `calc(var(--radius) - 4px)`  |
+
+## Usage rules
+
+- Always reference tokens via Tailwind classes rather than hardcoded hex/rgb values.
+- For custom inline styles, use `hsl(var(--TOKEN))` syntax.
+- Do not invent new colors — use the token palette above.
+- When a component needs a "brand" color, use `primary` (red) or `secondary` (navy).

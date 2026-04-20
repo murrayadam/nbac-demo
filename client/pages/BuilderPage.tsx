@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { Content, fetchOneEntry, isPreviewing } from "@builder.io/sdk-react";
 import { customComponents } from "@/builder-registry";
+import Layout from "@/components/Layout";
 import NotFound from "@/pages/NotFound";
 
 const BUILDER_API_KEY = import.meta.env.VITE_BUILDER_API_KEY as string;
@@ -31,11 +32,13 @@ export default function BuilderPage() {
   }
 
   return (
-    <Content
-      model="page"
-      content={content}
-      apiKey={BUILDER_API_KEY}
-      customComponents={customComponents}
-    />
+    <Layout>
+      <Content
+        model="page"
+        content={content}
+        apiKey={BUILDER_API_KEY}
+        customComponents={customComponents}
+      />
+    </Layout>
   );
 }
